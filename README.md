@@ -89,11 +89,6 @@ inngest-nextjs/
 └── public/              # Static assets
 ```
 
-## Join the World's Best Developer Course & Community Zero to Full Stack Hero! 🚀
-
-### Want to Master Modern Web Development?
-
-This project was built as part of the [Zero to Full Stack Hero](https://www.papareact.com/course) course. Join thousands of developers and learn how to build projects like this and much more!
 
 #### What You'll Learn:
 
@@ -113,7 +108,6 @@ This project was built as part of the [Zero to Full Stack Hero](https://www.papa
 - 👥 Peer Learning & Networking
 - 📈 Personal Growth Tracking
 
-[Join Zero to Full Stack Hero Today!](https://www.papareact.com/course)
 
 ## Support
 
